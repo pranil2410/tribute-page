@@ -1,2 +1,6 @@
-# tribute-page
-A simple, elegant tribute page designed with HTML and CSS, featuring a biography section, images, and external reference links.
+# Tribute Page
+
+A responsive tribute page project showcasing a person, event, or topic.
+
+## How to View
+Open `index.html` in your browser.
